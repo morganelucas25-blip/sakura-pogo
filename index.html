@@ -510,7 +510,10 @@
       <!-- Quick Category Filter Bar -->
       <div class="flex items-center gap-2 overflow-x-auto pb-1 text-xs font-bold">
         <button onclick="filterRadarCategory('all')" id="radar-btn-all" class="radar-filter-btn px-3 py-1.5 rounded-xl bg-pink-500 text-white font-black shadow-md transition-all whitespace-nowrap">
-          Tout voir (61)
+          Tout voir (74)
+        </button>
+        <button onclick="filterRadarCategory('semaine')" id="radar-btn-semaine" class="radar-filter-btn px-3 py-1.5 rounded-xl bg-[#0f172a] text-sky-300 hover:text-white border border-slate-700 transition-all whitespace-nowrap flex items-center gap-1.5">
+          <span>📅</span> Actu Semaine (2–8 déc.)
         </button>
         <button onclick="filterRadarCategory('genres')" id="radar-btn-genres" class="radar-filter-btn px-3 py-1.5 rounded-xl bg-[#0f172a] text-rose-300 hover:text-white border border-slate-700 transition-all whitespace-nowrap flex items-center gap-1.5">
           <span>👫</span> Traque de Genre ♂/♀
@@ -47114,6 +47117,133 @@
     // RADAR CARNET DE BORD : DONNÉES & MOTEUR JS
     // ==========================================
     const RADAR_DATA = {
+  "semaine": {
+    "title": "📅 Actu de la Semaine (2 – 8 Décembre 2026)",
+    "badge": "Tropical Paradise · Regidrago · Dialga Obscur · Lézargus Gmax",
+    "description": "Priorités hebdomadaires du 2 au 8 décembre 2026 (Raids, Combats Max et apparitions sauvages « Tropical Paradise »).",
+    "items": [
+      {
+        "id": "radar_sem_regidrago",
+        "name": "Regidrago (#895)",
+        "sub": "Raid 5★ (2–8 déc.) · Heure de Raids mer. 2 déc. 18h-19h · Manquant au Pokédex !",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png",
+        "tag": "🚨 Dex Manquant",
+        "tag_color": "rose",
+        "dex_family": "Regidrago",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_dialga_obs",
+        "name": "Dialga Obscur (#483)",
+        "sub": "Raid Obscur 5★ (2 déc.–5 janv.) · Légendaire manquant & Titan PvE Acier/Dragon",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
+        "tag": "🚨 Dex Manquant",
+        "tag_color": "rose",
+        "dex_family": "Dialga",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_lezargus_gmax",
+        "name": "Lézargus Gigamax (#818)",
+        "sub": "Sam. 5 déc. 14h-17h (6★, Shiny ✨) · #12 Dmax/Gmax (faible Plante & Électrik)",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/818.png",
+        "tag": "💥 Gmax 5 déc.",
+        "tag_color": "pink",
+        "dex_family": "Larméléon",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_mega_flagadoss",
+        "name": "Méga-Flagadoss (#080)",
+        "sub": "Méga-Raid (2–8 déc.) · Super Max Mega Levels & boost bonbons Eau/Psy",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
+        "tag": "🧬 Méga-Raid",
+        "tag_color": "cyan",
+        "dex_family": "Ramoloss",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_hexagel_dmax",
+        "name": "Hexagel Dynamax (#615)",
+        "sub": "Combats Max (30 nov.–6 déc.) · Relais dès lun. 7 déc. : Solochi Dynamax",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/615.png",
+        "tag": "💥 Dynamax",
+        "tag_color": "purple",
+        "dex_family": "Hexagel",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_viskuse",
+        "name": "Viskuse ♂ / ♀ (#592)",
+        "sub": "Raid 1★ (1–7 déc., Shiny ✨) · Dimorphisme complet bleu/rose (Moyade)",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
+        "tag": "⭐ Raid 1★",
+        "tag_color": "purple",
+        "dex_family": "Viskuse",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_concombaffe",
+        "name": "Concombaffe (#771)",
+        "sub": "Raid 3★ (1–7 déc., Shiny ✨) · Débuts du Pokémon (déjà #0771 au Dex)",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png",
+        "tag": "⭐ Raid 3★",
+        "tag_color": "purple",
+        "dex_family": "Concombaffe",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_ronflex",
+        "name": "Ronflex (#143)",
+        "sub": "Sauvage (1–7 déc.) · #28 Ligue Super PvP (chercher Attaque 0-5, Déf/PV hauts)",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+        "tag": "🌿 Sauvage PvP",
+        "tag_color": "emerald",
+        "dex_family": "Ronflex",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_ramoloss",
+        "name": "Ramoloss (#079)",
+        "sub": "Sauvage (1–7 déc.) · Bonbons pour Flagadoss Galar & Roigada Galar (S4)",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png",
+        "tag": "🍬 Bonbons S4",
+        "tag_color": "amber",
+        "dex_family": "Ramoloss",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_parecool",
+        "name": "Parecool (#287)",
+        "sub": "Sauvage (1–7 déc.) · Bonbons pour Vigoroth (Section 1)",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/287.png",
+        "tag": "🍬 Bonbons S1",
+        "tag_color": "amber",
+        "dex_family": "Parecool",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_nenupiot",
+        "name": "Nénupiot (#270)",
+        "sub": "Sauvage dès jeu. 4 déc. 10h · Ludicolo #50 Ligue Super & dimorphisme ♀",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/270.png",
+        "tag": "🌿 Dès 4 déc.",
+        "tag_color": "emerald",
+        "dex_family": "Nénupiot",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_noadkoko_alola",
+        "name": "Noadkoko d'Alola (#103)",
+        "sub": "Sauvage dès jeu. 4 déc. 10h · Exclusif rencontre directe (n'évolue pas de Nœunœuf)",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
+        "tag": "🌿 Dès 4 déc.",
+        "tag_color": "emerald",
+        "dex_family": "Nœunœuf",
+        "default_checked": false
+      }
+    ]
+  },
   "genres": {
     "title": "👫 Traque de Genre (Dimorphismes ♂ / ♀)",
     "badge": "6 Partenaires Manquants · Living Dex",
@@ -47336,7 +47466,6 @@
         "dex_family": "Cheniti **",
         "default_checked": false
       },
-
       {
         "id": "radar_sw_carapagos",
         "name": "Carapagos (#564)",
