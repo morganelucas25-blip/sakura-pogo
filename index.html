@@ -510,7 +510,7 @@
       <!-- Quick Category Filter Bar -->
       <div class="flex items-center gap-2 overflow-x-auto pb-1 text-xs font-bold">
         <button onclick="filterRadarCategory('all')" id="radar-btn-all" class="radar-filter-btn px-3 py-1.5 rounded-xl bg-pink-500 text-white font-black shadow-md transition-all whitespace-nowrap">
-          Tout voir (77)
+          Tout voir (84)
         </button>
         <button onclick="filterRadarCategory('semaine')" id="radar-btn-semaine" class="radar-filter-btn px-3 py-1.5 rounded-xl bg-[#0f172a] text-sky-300 hover:text-white border border-slate-700 transition-all whitespace-nowrap flex items-center gap-1.5">
           <span>📅</span> Actu Semaine (2–8 déc.)
@@ -47120,11 +47120,11 @@
   "semaine": {
     "title": "📅 Actu de la Semaine (2 – 8 Décembre 2026) — Par Objectif",
     "badge": "📖 Pokédex · ⚔️ Combat · 🍬 Bonbons · ✨ Shiny",
-    "description": "Priorités hebdomadaires du 2 au 8 décembre 2026 classées par objectif de chasse (Tropical Paradise, Raids & Combats Max).",
+    "description": "Priorités hebdomadaires du 2 au 8 décembre 2026 et Raids Obscurs du mois classés par objectif (Tropical Paradise, Raids & Combats Max).",
     "items": [
       {
         "id": "radar_sem_regidrago",
-        "group": "📖 Objectif Pokédex, Méga & Dimorphismes",
+        "group": "📖 Objectif Pokédex, Méga, Dimorphismes & Obscur/Purifié",
         "name": "Regidrago (#895)",
         "sub": "Raid 5★ (2–8 déc.) · Heure de Raids mer. 2 déc. 18h-19h · Manquant au Pokédex",
         "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png",
@@ -47135,9 +47135,9 @@
       },
       {
         "id": "radar_sem_dialga_obs",
-        "group": "📖 Objectif Pokédex, Méga & Dimorphismes",
+        "group": "📖 Objectif Pokédex, Méga, Dimorphismes & Obscur/Purifié",
         "name": "Dialga Obscur (#483)",
-        "sub": "Raid Obscur 5★ (2 déc.–5 janv.) · Légendaire manquant + forme Obscure 🌑",
+        "sub": "Raid Obscur 5★ (2 déc.–5 janv.) · Légendaire manquant + 🌑 + Titan PvE",
         "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
         "tag": "📖 Dex + 🌑",
         "tag_color": "rose",
@@ -47146,7 +47146,7 @@
       },
       {
         "id": "radar_sem_noadkoko_alola",
-        "group": "📖 Objectif Pokédex, Méga & Dimorphismes",
+        "group": "📖 Objectif Pokédex, Méga, Dimorphismes & Obscur/Purifié",
         "name": "Noadkoko d'Alola (#103)",
         "sub": "Sauvage dès jeu. 4 déc. 10h · Forme Alola manquante (rencontre directe obligatoire)",
         "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/103.png",
@@ -47157,9 +47157,9 @@
       },
       {
         "id": "radar_sem_mega_flagadoss",
-        "group": "📖 Objectif Pokédex, Méga & Dimorphismes",
+        "group": "📖 Objectif Pokédex, Méga, Dimorphismes & Obscur/Purifié",
         "name": "Méga-Flagadoss (#080)",
-        "sub": "Méga-Raid (2–8 déc.) · Débloquer Méga-Énergie + Super Max Mega Levels",
+        "sub": "Méga-Raid (2–8 déc.) · Méga-Énergie + Super Max Mega Levels (+ Shiny ✨)",
         "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
         "tag": "🧬 Méga Dex",
         "tag_color": "cyan",
@@ -47168,13 +47168,57 @@
       },
       {
         "id": "radar_sem_viskuse_f",
-        "group": "📖 Objectif Pokédex, Méga & Dimorphismes",
+        "group": "📖 Objectif Pokédex, Méga, Dimorphismes & Obscur/Purifié",
         "name": "Viskuse ♀ (#592)",
         "sub": "Raid 1★ (1–7 déc.) · Complète le dimorphisme ♀ rose (Viskuse ♂ déjà en S5)",
         "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
         "tag": "👫 Couple ♀",
         "tag_color": "pink",
         "dex_family": "Viskuse",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_sepiatop_obs",
+        "group": "📖 Objectif Pokédex, Méga, Dimorphismes & Obscur/Purifié",
+        "name": "Sepiatop Obscur (#686)",
+        "sub": "Raid Obscur 1★ (2 déc.–5 janv.) · Manque Sepiatroce + formes 🌑 et 🪄",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/686.png",
+        "tag": "🌑 Dex 🌑/🪄",
+        "tag_color": "rose",
+        "dex_family": "Sepiatop",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_cerfrousse_obs",
+        "group": "📖 Objectif Pokédex, Méga, Dimorphismes & Obscur/Purifié",
+        "name": "Cerfrousse Obscur (#234)",
+        "sub": "Raid Obscur 3★ (2 déc.–5 janv.) · Formes 🌑 et 🪄 manquantes au Pokédex",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/234.png",
+        "tag": "🌑 Dex 🌑/🪄",
+        "tag_color": "rose",
+        "dex_family": "Cerfrousse",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_cacnea_obs",
+        "group": "📖 Objectif Pokédex, Méga, Dimorphismes & Obscur/Purifié",
+        "name": "Cacnea Obscur (#331)",
+        "sub": "Raid Obscur 1★ (2 déc.–5 janv.) · Formes 🌑 et 🪄 manquantes (+ Shiny ✨)",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/331.png",
+        "tag": "🌑 Dex 🌑/🪄",
+        "tag_color": "rose",
+        "dex_family": "Cacnea",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_onix_obs",
+        "group": "📖 Objectif Pokédex, Méga, Dimorphismes & Obscur/Purifié",
+        "name": "Onix Obscur (#095)",
+        "sub": "Raid Obscur 3★ (2 déc.–5 janv.) · Steelix 🌑/🪄 (+ #90 Ligue Hyper / Méga)",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+        "tag": "🌑 Steelix 🌑/🪄",
+        "tag_color": "rose",
+        "dex_family": "Onix",
         "default_checked": false
       },
       {
@@ -47189,21 +47233,21 @@
         "default_checked": false
       },
       {
-        "id": "radar_sem_hexagel_dmax",
+        "id": "radar_sem_solochi_dmax",
         "group": "⚔️ Objectif Combat (PvE, Max & PvP)",
-        "name": "Hexagel Dynamax (#615)",
-        "sub": "Combats Max (30 nov.–6 déc.) · Relais lun. 7 déc. : Solochi Dynamax",
-        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/615.png",
-        "tag": "⚔️ Dynamax",
+        "name": "Solochi Dynamax (#633)",
+        "sub": "À venir lun. 7 déc. (Lundi Max 18h-19h) · Futur Trioxhydre Top Dragon/Ténèbres",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/633.png",
+        "tag": "💥 Dmax 7 déc.",
         "tag_color": "purple",
-        "dex_family": "Hexagel",
+        "dex_family": "Solochi",
         "default_checked": false
       },
       {
         "id": "radar_sem_ronflex",
         "group": "⚔️ Objectif Combat (PvE, Max & PvP)",
         "name": "Ronflex (#143)",
-        "sub": "Sauvage (1–7 déc.) · #28 Ligue Super PvP (viser Att 0-5, Déf/PV 12-15)",
+        "sub": "Sauvage (1–7 déc.) · #28 Ligue Super PvP (viser Att 0-5, Déf/PV hauts)",
         "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
         "tag": "⚔️ Ligue Super",
         "tag_color": "blue",
@@ -47219,6 +47263,28 @@
         "tag": "⚔️ Ligue Super",
         "tag_color": "blue",
         "dex_family": "Nénupiot",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_lokhlass_obs",
+        "group": "⚔️ Objectif Combat (PvE, Max & PvP)",
+        "name": "Lokhlass Obscur (#131)",
+        "sub": "Raid Obscur 3★ (2 déc.–5 janv.) · #92 Ligue Hyper (+ Shiny ✨)",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/131.png",
+        "tag": "⚔️ Ligue Hyper",
+        "tag_color": "blue",
+        "dex_family": "Lokhlass",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_minidraco_obs",
+        "group": "🍬 Objectif Bonbons",
+        "name": "Minidraco Obscur (#147)",
+        "sub": "Raid Obscur 1★ (2 déc.–5 janv.) · Bonbons Dragon + Draco/Dracolosse 🌑/🪄",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
+        "tag": "🍬 Bonbons PvE",
+        "tag_color": "amber",
+        "dex_family": "Minidraco",
         "default_checked": false
       },
       {
@@ -47252,6 +47318,17 @@
         "tag": "🍬 Bonbons S4/S6",
         "tag_color": "amber",
         "dex_family": "Brindibou",
+        "default_checked": false
+      },
+      {
+        "id": "radar_sem_hexagel_dmax",
+        "group": "✨ Objectif Shiny & Collecte Rare",
+        "name": "Hexagel Dynamax (#615)",
+        "sub": "Combats Max Tier 2 (30 nov.–6 déc., 400 PM, solo facile) · Shiny ✨ uniquement",
+        "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/615.png",
+        "tag": "✨ Shiny Dmax",
+        "tag_color": "yellow",
+        "dex_family": "Hexagel",
         "default_checked": false
       },
       {
